@@ -32,33 +32,33 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-11-27 by South African Reserve Bank — 23 rates. Updated 2026-11-27.</summary>
+<summary>Table as text: published 2026-11-30 by South African Reserve Bank — 23 rates. Updated 2026-11-30.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| EUR | ZAR | reference | 19.03 |
-| GBP | ZAR | reference | 22.7733 |
-| USD | ZAR | reference | 17.3544 |
-| ZAR | AUD | reference | 0.0864 |
-| ZAR | BRL | reference | 0.3257 |
+| EUR | ZAR | reference | 19.0003 |
+| GBP | ZAR | reference | 22.7507 |
+| USD | ZAR | reference | 17.4035 |
+| ZAR | AUD | reference | 0.0867 |
+| ZAR | BRL | reference | 0.3194 |
 | ZAR | BWP | reference | 0.8156 |
-| ZAR | CAD | reference | 0.0821 |
-| ZAR | CHF | reference | 0.0481 |
-| ZAR | CNY | reference | 0.3834 |
-| ZAR | DKK | reference | 0.3927 |
-| ZAR | HKD | reference | 0.4512 |
-| ZAR | ILS | reference | 0.1899 |
-| ZAR | INR | reference | 5.3528 |
-| ZAR | JPY | reference | 9.185 |
-| ZAR | KES | reference | 7.5024 |
-| ZAR | KRW | reference | 76.8797 |
-| ZAR | MWK | reference | 99.9176 |
-| ZAR | NOK | reference | 0.5595 |
-| ZAR | NZD | reference | 0.105 |
-| ZAR | SEK | reference | 0.5877 |
-| ZAR | THB | reference | 1.9543 |
-| ZAR | TWD | reference | 1.8992 |
-| ZAR | ZMW | reference | 1.2029 |
+| ZAR | CAD | reference | 0.082 |
+| ZAR | CHF | reference | 0.0482 |
+| ZAR | CNY | reference | 0.3823 |
+| ZAR | DKK | reference | 0.3933 |
+| ZAR | HKD | reference | 0.4501 |
+| ZAR | ILS | reference | 0.1897 |
+| ZAR | INR | reference | 5.3121 |
+| ZAR | JPY | reference | 9.1763 |
+| ZAR | KES | reference | 7.4813 |
+| ZAR | KRW | reference | 76.1628 |
+| ZAR | MWK | reference | 99.6357 |
+| ZAR | NOK | reference | 0.5653 |
+| ZAR | NZD | reference | 0.1055 |
+| ZAR | SEK | reference | 0.5914 |
+| ZAR | THB | reference | 1.9439 |
+| ZAR | TWD | reference | 1.893 |
+| ZAR | ZMW | reference | 1.2041 |
 
 </details>
 
