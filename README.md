@@ -32,33 +32,33 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-03 by South African Reserve Bank — 23 rates. Updated 2026-12-04.</summary>
+<summary>Table as text: published 2026-12-04 by South African Reserve Bank — 23 rates. Updated 2026-12-05.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| EUR | ZAR | reference | 18.8262 |
-| GBP | ZAR | reference | 22.5729 |
-| USD | ZAR | reference | 17.4059 |
-| ZAR | AUD | reference | 0.0867 |
-| ZAR | BRL | reference | 0.3213 |
-| ZAR | BWP | reference | 0.8172 |
-| ZAR | CAD | reference | 0.082 |
-| ZAR | CHF | reference | 0.0489 |
-| ZAR | CNY | reference | 0.3826 |
-| ZAR | DKK | reference | 0.397 |
-| ZAR | HKD | reference | 0.4501 |
-| ZAR | ILS | reference | 0.1868 |
-| ZAR | INR | reference | 5.3496 |
-| ZAR | JPY | reference | 9.2417 |
-| ZAR | KES | reference | 7.4774 |
-| ZAR | KRW | reference | 75.9475 |
-| ZAR | MWK | reference | 99.622 |
+| EUR | ZAR | reference | 18.932 |
+| GBP | ZAR | reference | 22.672 |
+| USD | ZAR | reference | 17.5053 |
+| ZAR | AUD | reference | 0.0868 |
+| ZAR | BRL | reference | 0.3233 |
+| ZAR | BWP | reference | 0.8149 |
+| ZAR | CAD | reference | 0.0815 |
+| ZAR | CHF | reference | 0.0487 |
+| ZAR | CNY | reference | 0.3811 |
+| ZAR | DKK | reference | 0.3948 |
+| ZAR | HKD | reference | 0.4475 |
+| ZAR | ILS | reference | 0.1882 |
+| ZAR | INR | reference | 5.3124 |
+| ZAR | JPY | reference | 9.1955 |
+| ZAR | KES | reference | 7.4377 |
+| ZAR | KRW | reference | 75.5609 |
+| ZAR | MWK | reference | 99.056 |
 | ZAR | NOK | reference | 0.5662 |
-| ZAR | NZD | reference | 0.1065 |
-| ZAR | SEK | reference | 0.5956 |
-| ZAR | THB | reference | 1.9508 |
-| ZAR | TWD | reference | 1.8949 |
-| ZAR | ZMW | reference | 1.2114 |
+| ZAR | NZD | reference | 0.1062 |
+| ZAR | SEK | reference | 0.5945 |
+| ZAR | THB | reference | 1.9437 |
+| ZAR | TWD | reference | 1.8866 |
+| ZAR | ZMW | reference | 1.2088 |
 
 </details>
 
