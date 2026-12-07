@@ -32,33 +32,33 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-04 by South African Reserve Bank — 23 rates. Updated 2026-12-05.</summary>
+<summary>Table as text: published 2026-12-07 by South African Reserve Bank — 23 rates. Updated 2026-12-07.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| EUR | ZAR | reference | 18.932 |
-| GBP | ZAR | reference | 22.672 |
-| USD | ZAR | reference | 17.5053 |
-| ZAR | AUD | reference | 0.0868 |
-| ZAR | BRL | reference | 0.3233 |
-| ZAR | BWP | reference | 0.8149 |
-| ZAR | CAD | reference | 0.0815 |
-| ZAR | CHF | reference | 0.0487 |
-| ZAR | CNY | reference | 0.3811 |
-| ZAR | DKK | reference | 0.3948 |
-| ZAR | HKD | reference | 0.4475 |
-| ZAR | ILS | reference | 0.1882 |
-| ZAR | INR | reference | 5.3124 |
-| ZAR | JPY | reference | 9.1955 |
-| ZAR | KES | reference | 7.4377 |
-| ZAR | KRW | reference | 75.5609 |
-| ZAR | MWK | reference | 99.056 |
-| ZAR | NOK | reference | 0.5662 |
-| ZAR | NZD | reference | 0.1062 |
-| ZAR | SEK | reference | 0.5945 |
-| ZAR | THB | reference | 1.9437 |
-| ZAR | TWD | reference | 1.8866 |
-| ZAR | ZMW | reference | 1.2088 |
+| EUR | ZAR | reference | 18.8226 |
+| GBP | ZAR | reference | 22.5758 |
+| USD | ZAR | reference | 17.348 |
+| ZAR | AUD | reference | 0.0873 |
+| ZAR | BRL | reference | 0.3286 |
+| ZAR | BWP | reference | 0.8182 |
+| ZAR | CAD | reference | 0.0819 |
+| ZAR | CHF | reference | 0.0491 |
+| ZAR | CNY | reference | 0.3842 |
+| ZAR | DKK | reference | 0.3971 |
+| ZAR | HKD | reference | 0.4516 |
+| ZAR | ILS | reference | 0.188 |
+| ZAR | INR | reference | 5.3511 |
+| ZAR | JPY | reference | 9.2581 |
+| ZAR | KES | reference | 7.4994 |
+| ZAR | KRW | reference | 75.5621 |
+| ZAR | MWK | reference | 99.9546 |
+| ZAR | NOK | reference | 0.5707 |
+| ZAR | NZD | reference | 0.1068 |
+| ZAR | SEK | reference | 0.5964 |
+| ZAR | THB | reference | 1.9489 |
+| ZAR | TWD | reference | 1.9002 |
+| ZAR | ZMW | reference | 1.2229 |
 
 </details>
 
