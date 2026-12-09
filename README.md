@@ -32,33 +32,33 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-08 by South African Reserve Bank — 23 rates. Updated 2026-12-08.</summary>
+<summary>Table as text: published 2026-12-09 by South African Reserve Bank — 23 rates. Updated 2026-12-09.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| EUR | ZAR | reference | 18.9061 |
-| GBP | ZAR | reference | 22.6098 |
-| USD | ZAR | reference | 17.4049 |
-| ZAR | AUD | reference | 0.0874 |
-| ZAR | BRL | reference | 0.3267 |
-| ZAR | BWP | reference | 0.8167 |
-| ZAR | CAD | reference | 0.0819 |
-| ZAR | CHF | reference | 0.0491 |
-| ZAR | CNY | reference | 0.3834 |
-| ZAR | DKK | reference | 0.3953 |
-| ZAR | HKD | reference | 0.45 |
-| ZAR | ILS | reference | 0.1883 |
-| ZAR | INR | reference | 5.3172 |
-| ZAR | JPY | reference | 9.2241 |
-| ZAR | KES | reference | 7.4749 |
-| ZAR | KRW | reference | 76.0295 |
-| ZAR | MWK | reference | 99.6277 |
-| ZAR | NOK | reference | 0.5683 |
-| ZAR | NZD | reference | 0.1063 |
+| EUR | ZAR | reference | 18.9449 |
+| GBP | ZAR | reference | 22.7187 |
+| USD | ZAR | reference | 17.439 |
+| ZAR | AUD | reference | 0.087 |
+| ZAR | BRL | reference | 0.3274 |
+| ZAR | BWP | reference | 0.8163 |
+| ZAR | CAD | reference | 0.0817 |
+| ZAR | CHF | reference | 0.049 |
+| ZAR | CNY | reference | 0.3828 |
+| ZAR | DKK | reference | 0.3945 |
+| ZAR | HKD | reference | 0.449 |
+| ZAR | ILS | reference | 0.188 |
+| ZAR | INR | reference | 5.3032 |
+| ZAR | JPY | reference | 9.2419 |
+| ZAR | KES | reference | 7.4603 |
+| ZAR | KRW | reference | 75.7582 |
+| ZAR | MWK | reference | 99.4326 |
+| ZAR | NOK | reference | 0.5656 |
+| ZAR | NZD | reference | 0.1057 |
 | ZAR | SEK | reference | 0.5937 |
-| ZAR | THB | reference | 1.9489 |
-| ZAR | TWD | reference | 1.8952 |
-| ZAR | ZMW | reference | 1.2209 |
+| ZAR | THB | reference | 1.9471 |
+| ZAR | TWD | reference | 1.8949 |
+| ZAR | ZMW | reference | 1.2222 |
 
 </details>
 
