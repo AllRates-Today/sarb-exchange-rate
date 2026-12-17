@@ -32,33 +32,33 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-15 by South African Reserve Bank — 23 rates. Updated 2026-12-16.</summary>
+<summary>Table as text: published 2026-12-17 by South African Reserve Bank — 23 rates. Updated 2026-12-17.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| EUR | ZAR | reference | 18.8564 |
-| GBP | ZAR | reference | 22.5493 |
-| USD | ZAR | reference | 17.5563 |
-| ZAR | AUD | reference | 0.0882 |
-| ZAR | BRL | reference | 0.3282 |
-| ZAR | BWP | reference | 0.8155 |
-| ZAR | CAD | reference | 0.0821 |
-| ZAR | CHF | reference | 0.0494 |
-| ZAR | CNY | reference | 0.3815 |
-| ZAR | DKK | reference | 0.3965 |
-| ZAR | HKD | reference | 0.4461 |
-| ZAR | ILS | reference | 0.1904 |
-| ZAR | INR | reference | 5.241 |
-| ZAR | JPY | reference | 9.2155 |
-| ZAR | KES | reference | 7.4161 |
-| ZAR | KRW | reference | 76.2652 |
-| ZAR | MWK | reference | 98.7685 |
-| ZAR | NOK | reference | 0.5721 |
-| ZAR | NZD | reference | 0.1064 |
+| EUR | ZAR | reference | 18.9029 |
+| GBP | ZAR | reference | 22.5777 |
+| USD | ZAR | reference | 17.6844 |
+| ZAR | AUD | reference | 0.0883 |
+| ZAR | BRL | reference | 0.3255 |
+| ZAR | BWP | reference | 0.8142 |
+| ZAR | CAD | reference | 0.0818 |
+| ZAR | CHF | reference | 0.0493 |
+| ZAR | CNY | reference | 0.3796 |
+| ZAR | DKK | reference | 0.3955 |
+| ZAR | HKD | reference | 0.443 |
+| ZAR | ILS | reference | 0.1901 |
+| ZAR | INR | reference | 5.2155 |
+| ZAR | JPY | reference | 9.1657 |
+| ZAR | KES | reference | 7.3766 |
+| ZAR | KRW | reference | 76.1292 |
+| ZAR | MWK | reference | 98.0531 |
+| ZAR | NOK | reference | 0.5714 |
+| ZAR | NZD | reference | 0.1065 |
 | ZAR | SEK | reference | 0.6002 |
-| ZAR | THB | reference | 1.9335 |
-| ZAR | TWD | reference | 1.8862 |
-| ZAR | ZMW | reference | 1.2363 |
+| ZAR | THB | reference | 1.9285 |
+| ZAR | TWD | reference | 1.8721 |
+| ZAR | ZMW | reference | 1.2384 |
 
 </details>
 
