@@ -32,33 +32,33 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-18 by South African Reserve Bank — 23 rates. Updated 2026-12-18.</summary>
+<summary>Table as text: published 2026-12-21 by South African Reserve Bank — 23 rates. Updated 2026-12-21.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| EUR | ZAR | reference | 18.9957 |
-| GBP | ZAR | reference | 22.6608 |
-| USD | ZAR | reference | 17.7141 |
-| ZAR | AUD | reference | 0.0872 |
-| ZAR | BRL | reference | 0.32 |
-| ZAR | BWP | reference | 0.8128 |
-| ZAR | CAD | reference | 0.0814 |
+| EUR | ZAR | reference | 18.9507 |
+| GBP | ZAR | reference | 22.6576 |
+| USD | ZAR | reference | 17.7491 |
+| ZAR | AUD | reference | 0.087 |
+| ZAR | BRL | reference | 0.3199 |
+| ZAR | BWP | reference | 0.813 |
+| ZAR | CAD | reference | 0.0812 |
 | ZAR | CHF | reference | 0.0489 |
-| ZAR | CNY | reference | 0.3784 |
-| ZAR | DKK | reference | 0.3936 |
-| ZAR | HKD | reference | 0.4423 |
-| ZAR | ILS | reference | 0.1876 |
-| ZAR | INR | reference | 5.2165 |
-| ZAR | JPY | reference | 9.1049 |
-| ZAR | KES | reference | 7.3642 |
-| ZAR | KRW | reference | 75.9072 |
-| ZAR | MWK | reference | 97.8885 |
-| ZAR | NOK | reference | 0.5639 |
-| ZAR | NZD | reference | 0.1054 |
-| ZAR | SEK | reference | 0.5949 |
-| ZAR | THB | reference | 1.9287 |
-| ZAR | TWD | reference | 1.8701 |
-| ZAR | ZMW | reference | 1.2417 |
+| ZAR | CNY | reference | 0.378 |
+| ZAR | DKK | reference | 0.3945 |
+| ZAR | HKD | reference | 0.4412 |
+| ZAR | ILS | reference | 0.1875 |
+| ZAR | INR | reference | 5.2059 |
+| ZAR | JPY | reference | 9.1089 |
+| ZAR | KES | reference | 7.3469 |
+| ZAR | KRW | reference | 75.2067 |
+| ZAR | MWK | reference | 97.6957 |
+| ZAR | NOK | reference | 0.5625 |
+| ZAR | NZD | reference | 0.1052 |
+| ZAR | SEK | reference | 0.5939 |
+| ZAR | THB | reference | 1.9297 |
+| ZAR | TWD | reference | 1.8621 |
+| ZAR | ZMW | reference | 1.2465 |
 
 </details>
 
