@@ -32,33 +32,33 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-21 by South African Reserve Bank — 23 rates. Updated 2026-12-21.</summary>
+<summary>Table as text: published 2026-12-22 by South African Reserve Bank — 23 rates. Updated 2026-12-22.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| EUR | ZAR | reference | 18.9507 |
-| GBP | ZAR | reference | 22.6576 |
-| USD | ZAR | reference | 17.7491 |
-| ZAR | AUD | reference | 0.087 |
-| ZAR | BRL | reference | 0.3199 |
-| ZAR | BWP | reference | 0.813 |
-| ZAR | CAD | reference | 0.0812 |
-| ZAR | CHF | reference | 0.0489 |
-| ZAR | CNY | reference | 0.378 |
-| ZAR | DKK | reference | 0.3945 |
-| ZAR | HKD | reference | 0.4412 |
+| EUR | ZAR | reference | 19.0252 |
+| GBP | ZAR | reference | 22.7009 |
+| USD | ZAR | reference | 17.7698 |
+| ZAR | AUD | reference | 0.0867 |
+| ZAR | BRL | reference | 0.3175 |
+| ZAR | BWP | reference | 0.8121 |
+| ZAR | CAD | reference | 0.0808 |
+| ZAR | CHF | reference | 0.0487 |
+| ZAR | CNY | reference | 0.3775 |
+| ZAR | DKK | reference | 0.3929 |
+| ZAR | HKD | reference | 0.4409 |
 | ZAR | ILS | reference | 0.1875 |
-| ZAR | INR | reference | 5.2059 |
-| ZAR | JPY | reference | 9.1089 |
-| ZAR | KES | reference | 7.3469 |
-| ZAR | KRW | reference | 75.2067 |
-| ZAR | MWK | reference | 97.6957 |
-| ZAR | NOK | reference | 0.5625 |
-| ZAR | NZD | reference | 0.1052 |
-| ZAR | SEK | reference | 0.5939 |
-| ZAR | THB | reference | 1.9297 |
-| ZAR | TWD | reference | 1.8621 |
-| ZAR | ZMW | reference | 1.2465 |
+| ZAR | INR | reference | 5.2152 |
+| ZAR | JPY | reference | 9.0865 |
+| ZAR | KES | reference | 7.3355 |
+| ZAR | KRW | reference | 75.437 |
+| ZAR | MWK | reference | 97.5819 |
+| ZAR | NOK | reference | 0.5593 |
+| ZAR | NZD | reference | 0.1048 |
+| ZAR | SEK | reference | 0.5906 |
+| ZAR | THB | reference | 1.9198 |
+| ZAR | TWD | reference | 1.8638 |
+| ZAR | ZMW | reference | 1.26 |
 
 </details>
 
