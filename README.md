@@ -32,33 +32,33 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-28 by South African Reserve Bank — 23 rates. Updated 2026-12-28.</summary>
+<summary>Table as text: published 2026-12-29 by South African Reserve Bank — 23 rates. Updated 2026-12-29.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| EUR | ZAR | reference | 19.1095 |
-| GBP | ZAR | reference | 22.8294 |
-| USD | ZAR | reference | 17.897 |
-| ZAR | AUD | reference | 0.0861 |
-| ZAR | BRL | reference | 0.3156 |
-| ZAR | BWP | reference | 0.8045 |
-| ZAR | CAD | reference | 0.0803 |
-| ZAR | CHF | reference | 0.0484 |
-| ZAR | CNY | reference | 0.3735 |
-| ZAR | DKK | reference | 0.3911 |
-| ZAR | HKD | reference | 0.4381 |
-| ZAR | ILS | reference | 0.1864 |
-| ZAR | INR | reference | 5.2245 |
-| ZAR | JPY | reference | 9.0999 |
-| ZAR | KES | reference | 7.2638 |
-| ZAR | KRW | reference | 74.8081 |
-| ZAR | MWK | reference | 96.8693 |
-| ZAR | NOK | reference | 0.5577 |
+| EUR | ZAR | reference | 19.0366 |
+| GBP | ZAR | reference | 22.7917 |
+| USD | ZAR | reference | 17.8346 |
+| ZAR | AUD | reference | 0.086 |
+| ZAR | BRL | reference | 0.3184 |
+| ZAR | BWP | reference | 0.8114 |
+| ZAR | CAD | reference | 0.0806 |
+| ZAR | CHF | reference | 0.0485 |
+| ZAR | CNY | reference | 0.3741 |
+| ZAR | DKK | reference | 0.3926 |
+| ZAR | HKD | reference | 0.4395 |
+| ZAR | ILS | reference | 0.1857 |
+| ZAR | INR | reference | 5.2388 |
+| ZAR | JPY | reference | 9.1182 |
+| ZAR | KES | reference | 7.2948 |
+| ZAR | KRW | reference | 74.561 |
+| ZAR | MWK | reference | 97.2273 |
+| ZAR | NOK | reference | 0.5561 |
 | ZAR | NZD | reference | 0.1042 |
-| ZAR | SEK | reference | 0.5888 |
-| ZAR | THB | reference | 1.9056 |
-| ZAR | TWD | reference | 1.8484 |
-| ZAR | ZMW | reference | 1.2756 |
+| ZAR | SEK | reference | 0.5897 |
+| ZAR | THB | reference | 1.9042 |
+| ZAR | TWD | reference | 1.852 |
+| ZAR | ZMW | reference | 1.277 |
 
 </details>
 
