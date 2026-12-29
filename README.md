@@ -152,7 +152,7 @@ console.log(table.rate_date, table.rates.length);
 
 ### Table for a date
 
-Paid plans. The official table for any date since 2000 — weekends and holidays return the most recent published date, flagged via `published_on_requested_date`, which is exactly the in-force rate a filing needs.
+Medium plan and up. The official table for any date since 2000 — weekends and holidays return the most recent published date, flagged via `published_on_requested_date`, which is exactly the in-force rate a filing needs.
 
 ```js
 import { getRatesForDate } from 'sarb-exchange-rate';
@@ -177,7 +177,7 @@ const one = await getRatesForDate('2026-06-30', { apiKey: 'art_live_...', source
 
 ### Daily time series
 
-Paid plans. One resolved rate per publication date — ready for charting, revaluation runs, or audit workpapers.
+Medium plan and up. One resolved rate per publication date — ready for charting, revaluation runs, or audit workpapers.
 
 ```js
 import { getHistory } from 'sarb-exchange-rate';
@@ -251,7 +251,7 @@ curl "https://allratestoday.com/api/v1/central-bank/sarb/latest?format=xml&api_k
 - MCP server: `npx -y @allratestoday/central-bank-mcp` (stdio) or the hosted endpoint `https://allratestoday.com/api/mcp` — tools for official rates, history, cross-bank comparison and publication calendars
 - Already using the general SDK or MCP server? Since 2026-10-01 [`@allratestoday/sdk`](https://www.npmjs.com/package/@allratestoday/sdk) 1.4+ has `officialRates('sarb')` and [`@allratestoday/mcp-server`](https://www.npmjs.com/package/@allratestoday/mcp-server) 0.6+ has a `get_official_rates` tool — both return this source's latest table with no key, so you can add it without a second dependency
 - Claude Code plugin (no key): `/plugin marketplace add AllRates-Today/claude-code-plugin` then `/plugin install allratestoday@allratestoday` — bundles both MCP servers plus an `/official-rate sarb ...` command
-- Evaluating? Agents can self-issue a trial key with no signup: `POST https://allratestoday.com/api/agent/keys` (send `Content-Type: application/json`) returns a 100-call key valid 7 days that covers the free-plan methods (latest table, pairs); dated tables and history need a [paid plan](https://allratestoday.com/pricing/). The MCP servers expose it as `request_trial_key`
+- Evaluating? Agents can self-issue a trial key with no signup: `POST https://allratestoday.com/api/agent/keys` (send `Content-Type: application/json`) returns a 100-call key valid 7 days that covers the free-plan methods (latest table, pairs); dated tables and history need the [Medium plan or higher](https://allratestoday.com/pricing/). The MCP servers expose it as `request_trial_key`
 - Machine-readable site guide: [llms.txt](https://allratestoday.com/llms.txt) · [for-ai-agents](https://allratestoday.com/for-ai-agents/)
 
 ## ⚖️ Official vs derived rates
@@ -282,7 +282,7 @@ try {
 | — | Missing `apiKey` (thrown before any request) |
 | `400` | Malformed date or parameters |
 | `401` | Invalid API key |
-| `403` | Endpoint needs a [paid plan](https://allratestoday.com/pricing/) (historical dates & series) |
+| `403` | Endpoint needs the [Medium plan or higher](https://allratestoday.com/pricing/) (historical dates & series) |
 | `404` | Pair or date range not covered by South African Reserve Bank |
 | `429` | Monthly quota exceeded |
 
@@ -313,8 +313,8 @@ getRate('USD', 'ZAR', { apiKey: 'art_live_...' }).then((pair) => console.log(pai
 | ------ | ---- | ----------- |
 | `getRate(source, target, { apiKey })` | Free | Latest rate for one pair, resolved from the official table |
 | `getLatestRates({ apiKey })` | Free | The central bank's full latest official table |
-| `getRatesForDate(date, { apiKey, source?, target? })` | Paid | The official table (or one pair) for a YYYY-MM-DD date |
-| `getHistory({ symbol \| source+target, from?, to? }, { apiKey })` | Paid | Daily series since 2000 |
+| `getRatesForDate(date, { apiKey, source?, target? })` | Medium and up | The official table (or one pair) for a YYYY-MM-DD date |
+| `getHistory({ symbol \| source+target, from?, to? }, { apiKey })` | Medium and up | Daily series since 2000 |
 
 ## 📥 Bulk data (no key)
 

@@ -32,13 +32,13 @@ async function getRate(source, target, options) {
   return request('/latest', { source, target }, options);
 }
 
-/** Published table for a date (YYYY-MM-DD). Paid plans. Weekends/holidays return the most recent published date. */
+/** Published table for a date (YYYY-MM-DD). Medium plan and up. Weekends/holidays return the most recent published date. */
 async function getRatesForDate(date, options) {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(String(date))) throw new Error('date must be YYYY-MM-DD');
   return request('/' + date, options && options.source ? { source: options.source, target: options.target } : {}, options);
 }
 
-/** Daily time series. Pass { symbol } or { source, target }, optional from/to (YYYY-MM-DD). Paid plans. */
+/** Daily time series. Pass { symbol } or { source, target }, optional from/to (YYYY-MM-DD). Medium plan and up. */
 async function getHistory(query, options) {
   const { symbol, source, target, from, to } = query || {};
   return request('/history', { symbol, source, target, from, to }, options);
