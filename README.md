@@ -32,33 +32,33 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-29 by South African Reserve Bank — 23 rates. Updated 2026-12-29.</summary>
+<summary>Table as text: published 2026-12-30 by South African Reserve Bank — 23 rates. Updated 2026-12-30.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| EUR | ZAR | reference | 19.0366 |
-| GBP | ZAR | reference | 22.7917 |
-| USD | ZAR | reference | 17.8346 |
+| EUR | ZAR | reference | 19.0439 |
+| GBP | ZAR | reference | 22.8186 |
+| USD | ZAR | reference | 17.949 |
 | ZAR | AUD | reference | 0.086 |
-| ZAR | BRL | reference | 0.3184 |
-| ZAR | BWP | reference | 0.8114 |
-| ZAR | CAD | reference | 0.0806 |
-| ZAR | CHF | reference | 0.0485 |
-| ZAR | CNY | reference | 0.3741 |
+| ZAR | BRL | reference | 0.3161 |
+| ZAR | BWP | reference | 0.8098 |
+| ZAR | CAD | reference | 0.0804 |
+| ZAR | CHF | reference | 0.0484 |
+| ZAR | CNY | reference | 0.3712 |
 | ZAR | DKK | reference | 0.3926 |
-| ZAR | HKD | reference | 0.4395 |
+| ZAR | HKD | reference | 0.4369 |
 | ZAR | ILS | reference | 0.1857 |
-| ZAR | INR | reference | 5.2388 |
-| ZAR | JPY | reference | 9.1182 |
-| ZAR | KES | reference | 7.2948 |
-| ZAR | KRW | reference | 74.561 |
-| ZAR | MWK | reference | 97.2273 |
-| ZAR | NOK | reference | 0.5561 |
-| ZAR | NZD | reference | 0.1042 |
-| ZAR | SEK | reference | 0.5897 |
-| ZAR | THB | reference | 1.9042 |
-| ZAR | TWD | reference | 1.852 |
-| ZAR | ZMW | reference | 1.277 |
+| ZAR | INR | reference | 5.2219 |
+| ZAR | JPY | reference | 9.0529 |
+| ZAR | KES | reference | 7.2427 |
+| ZAR | KRW | reference | 74.1644 |
+| ZAR | MWK | reference | 96.6074 |
+| ZAR | NOK | reference | 0.5586 |
+| ZAR | NZD | reference | 0.104 |
+| ZAR | SEK | reference | 0.5903 |
+| ZAR | THB | reference | 1.8934 |
+| ZAR | TWD | reference | 1.8425 |
+| ZAR | ZMW | reference | 1.2689 |
 
 </details>
 
